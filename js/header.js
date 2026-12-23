@@ -3,6 +3,7 @@ const SITE_PAGES = [
     { id: "home",      title: "Αρχική",      href: "./" },
     { id: "about",     title: "Σχετικά",     href: "AboutMe.html" },
     { id: "education", title: "Εκπαίδευση",  href: "Education.html" },
+    { id: "experience", title: "Εμπειρία",   href: "Experience.html"},
     { id: "hobbies",   title: "Χόμπι",       href: "Hobbies.html" },
     { id: "contact",   title: "Επικοινωνία", href: "Contact.html" }
 ];
